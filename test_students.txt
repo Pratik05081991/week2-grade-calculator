@@ -1,0 +1,33 @@
+# Test Input Data — Student Grade Calculator
+# Use these values when manually testing the program
+# Format: Student Name | Math | Science | English
+
+# ── Test Case 1: All grade levels ──────────────────────────────
+# Run program with 5 students and enter the data below:
+
+Student Name    | Math  | Science | English | Expected Grade
+----------------|-------|---------|---------|---------------
+Rohan Mehta     | 95    | 92      | 97      | A (Excellent)
+Priya Sharma    | 85    | 88      | 82      | B (Very Good)
+Amit Joshi      | 72    | 75      | 70      | C (Good)
+Sneha Patil     | 65    | 60      | 63      | D (Needs Improvement)
+Ravi Kumar      | 45    | 50      | 40      | F (Failed)
+
+# ── Test Case 2: Edge / boundary values ────────────────────────
+# Enter exactly at grade boundaries to verify correct assignment
+
+Student Name    | Math  | Science | English | Expected Grade
+----------------|-------|---------|---------|---------------
+Boundary A      | 90    | 90      | 90      | A (exactly 90)
+Boundary B      | 80    | 80      | 80      | B (exactly 80)
+Boundary C      | 70    | 70      | 70      | C (exactly 70)
+Boundary D      | 60    | 60      | 60      | D (exactly 60)
+Boundary F      | 59    | 59      | 59      | F (just below 60)
+
+# ── Test Case 3: Validation testing ───────────────────────────
+# Enter these INVALID values to test error handling:
+# - Type "abc" when asked for marks       → should show error
+# - Type "-5" for a mark                  → should show range error
+# - Type "105" for a mark                 → should show range error
+# - Press Enter with no name              → should ask again
+# - Type "0" for number of students       → should ask again
